@@ -45,4 +45,4 @@ print(marks.max())
 
 # axis operation
 print(marks.mean(axis=0)) # subject-wise avg
-print(marks.mean(axis=1)) # row-wise
+print(marks.mean(axis=1)) # row-wise operation
